@@ -2,7 +2,7 @@
 // 記録の読み書きは ctx.storage だけを通す。文字は textContent と DOM API で出す。
 import { buildRecipe } from "./study-engine.js";
 
-const CAUTION = "アイコン削除・住所変更・Safari データ消去の前、および週1回は控えを書き出してください。";
+const CAUTION = "アイコン削除・開くURLの変更・Safari データ消去の前、および週1回は控えを書き出してください。";
 const SEEN = "書き出したファイル（か貼り付けたメモ）があるのを見てから進む（控えを見た）";
 const ACTIONS = {
   restore: { title: "控えから復元", run: "この内容で復元する" },

@@ -7,6 +7,7 @@ import { registerExtras } from "./ui-extras.js";
 import { registerExam } from "./ui-exam.js";
 import { registerTools } from "./ui-tools.js";
 import { registerEndless } from "./ui-endless.js";
+import { createHelp } from "./ui-help.js";
 
 function getLocalStorage() {
   try {
@@ -60,13 +61,14 @@ async function boot() {
       root,
       "教材を読み込めませんでした",
       `${loaded.message}${fileLabel}`,
-      "画面に出たファイルを PC で直し、検査（node tools/validate-data.mjs）を通して開き直してください。学習記録には触れていません。"
+      "電波や通信状態を確かめて開き直してください。直らない時は、この画面の内容をアプリを共有してくれた人へ伝えてください。学習記録には触れていません。"
     );
     return;
   }
 
   const ctx = { storage, data: loaded, now, random, readText };
-  const router = createRouter({ root, ctx });
+  const help = createHelp({ ctx });
+  const router = createRouter({ root, ctx, help });
   registerCore(router);
   registerSettings(router);
   registerExtras(router);
@@ -83,6 +85,6 @@ boot().catch((error) => {
     root,
     "アプリを起動できませんでした",
     error?.message || String(error),
-    "PC の配信と Wi-Fi を確かめて開き直してください。"
+    "電波や通信状態を確かめて開き直してください。直らない時は、アプリを共有してくれた人へ伝えてください。"
   );
 });

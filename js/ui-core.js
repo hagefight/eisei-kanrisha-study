@@ -9,6 +9,7 @@ import {
   applyAnswers,
   setUnsure,
 } from "./study-engine.js";
+import { buildWelcomeCard } from "./ui-help.js";
 import { RELEASE } from "./version.js";
 
 const MENU_ITEMS = [
@@ -53,7 +54,7 @@ function actions(...buttons) {
 
 /* ---------- ルーター ---------- */
 
-export function createRouter({ root, ctx }) {
+export function createRouter({ root, ctx, help }) {
   const screens = new Map();
   let cleanup = null;
   let generation = 0;
@@ -73,7 +74,8 @@ export function createRouter({ root, ctx }) {
   });
   const nav = el("nav", "app-nav", null, navButtons.map(({ node }) => node));
   notice.append(button(ctx, "閉じる", "notice-close", hideNotice));
-  const shell = el("div", "app", null, [el("header", "app-header", null, [title]), notice, main, nav]);
+  const header = el("header", "app-header", null, [title, help?.button]);
+  const shell = el("div", "app", null, [header, notice, main, nav, help?.overlay]);
 
   function hideNotice() {
     notice.hidden = true;
@@ -116,6 +118,10 @@ export function createRouter({ root, ctx }) {
     const found = screens.has(name) ? name : "home";
     const screen = screens.get(found);
     const current = ++generation;
+    const screenParams = found === name ? (params ?? {}) : {};
+    // ガイドは移った先の画面の説明に切り替え、開いていたら閉じる。
+    help?.close();
+    help?.setScreen(found, screenParams);
     const container = el("div", `screen screen-${found}`);
     main.replaceChildren(container);
     title.textContent = screen?.title ?? "";
@@ -123,7 +129,7 @@ export function createRouter({ root, ctx }) {
     globalThis.scrollTo?.(0, 0);
     try {
       if (!screen) throw new Error("ホーム画面が登録されていません");
-      const result = screen.render(container, found === name ? (params ?? {}) : {}, ctx);
+      const result = screen.render(container, screenParams, ctx);
       if (typeof result === "function") {
         // render の中で別の画面へ移った時は、この画面の後片付けをすぐ行う。
         if (current === generation) cleanup = result;
@@ -140,6 +146,7 @@ export function createRouter({ root, ctx }) {
 
   ctx.go = go;
   ctx.notify = notify;
+  if (help) ctx.openHelp = (tab) => help.open(tab);
 
   return {
     registerScreen(name, { title: screenTitle, menu = null, render }) {
@@ -198,7 +205,7 @@ function topicTags(data, record, topicId) {
     tags.append(el("span", read ? "tag tag-read" : "tag tag-unread", read ? "学習済" : "未学習"));
   }
   if (!data.byKind.questions.some((q) => q.topicId === topicId && q.level === "applied")) {
-    tags.append(el("span", "tag tag-preparing", "応用準備中"));
+    tags.append(el("span", "tag tag-preparing", "基礎問題のみ"));
   }
   return tags;
 }
@@ -256,6 +263,9 @@ function renderHome(container, params, ctx) {
   if (record) {
     const today = pickToday(record, ctx.data, ctx.now());
     const review = pickReview(record, ctx.data);
+    // 記録がまだ無い人にだけ、ボタンの並びの前に案内を出す。
+    const welcome = ctx.openHelp ? buildWelcomeCard(record, ctx.openHelp) : null;
+    if (welcome) container.append(welcome);
     container.append(
       el("div", "home-actions", null, [
         goButton(ctx, "サクッと1問1答 ∞", "endless", undefined, "button button-primary"),

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="プッシュプル型換気装置の構成">
+  <title>プッシュプル型換気装置の構成</title>
+  <rect x="4" y="4" width="352" height="232" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="14" y1="212" x2="346" y2="212" stroke="#94a3b8" stroke-width="2"/>
+  <g>
+    <rect x="136" y="186" width="60" height="10" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <line x1="144" y1="196" x2="144" y2="212" stroke="#475569" stroke-width="3"/>
+    <line x1="188" y1="196" x2="188" y2="212" stroke="#475569" stroke-width="3"/>
+    <rect x="148" y="170" width="36" height="16" rx="3" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>
+    <path d="M156 166 Q154 156 162 148" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+    <path d="M168 166 Q166 156 174 148" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g data-part="supply_fan">
+    <circle cx="32" cy="124" r="20" fill="#bae6fd" stroke="#0369a1" stroke-width="2.5"/>
+    <line x1="18" y1="124" x2="46" y2="124" stroke="#0369a1" stroke-width="2"/>
+    <line x1="32" y1="110" x2="32" y2="138" stroke="#0369a1" stroke-width="2"/>
+    <circle cx="32" cy="124" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="32" y="124" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text>
+  </g>
+  <g data-part="push_hood">
+    <path d="M52 112 L68 58 L88 58 L88 190 L68 190 L52 136 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round"/>
+    <line x1="82" y1="68" x2="82" y2="180" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="74" cy="84" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="74" y="84" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+  </g>
+  <g data-part="uniform_flow">
+    <rect x="92" y="60" width="124" height="126" rx="6" fill="#e0f2fe" fill-opacity="0.55" stroke="none"/>
+    <line x1="98" y1="78" x2="206" y2="78" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="214,78 204,73 204,83" fill="#0284c7"/>
+    <line x1="98" y1="108" x2="206" y2="108" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="214,108 204,103 204,113" fill="#0284c7"/>
+    <line x1="98" y1="138" x2="206" y2="138" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="214,138 204,133 204,143" fill="#0284c7"/>
+    <line x1="98" y1="164" x2="206" y2="164" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="214,164 204,159 204,169" fill="#0284c7"/>
+    <circle cx="186" cy="108" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="186" y="108" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text>
+  </g>
+  <g data-part="capture_plane">
+    <rect x="132" y="24" width="32" height="176" fill="#ffffff" fill-opacity="0"/>
+    <rect x="143" y="54" width="10" height="140" rx="3" fill="#fef08a" fill-opacity="0.65"/>
+    <line x1="148" y1="52" x2="148" y2="196" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+    <circle cx="148" cy="38" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="148" y="38" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text>
+  </g>
+  <g data-part="pull_hood">
+    <path d="M220 58 L240 58 L256 108 L256 140 L240 190 L220 190 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="236" cy="124" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="236" y="124" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">5</text>
+  </g>
+  <g data-part="exhaust_unit">
+    <rect x="256" y="116" width="14" height="16" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <rect x="270" y="92" width="42" height="64" rx="5" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+    <line x1="280" y1="100" x2="280" y2="148" stroke="#15803d" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="322" y="38" width="16" height="72" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2.5"/>
+    <circle cx="330" cy="124" r="16" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2.5"/>
+    <line x1="330" y1="34" x2="330" y2="20" stroke="#7e22ce" stroke-width="2.5" stroke-linecap="round"/>
+    <polygon points="330,14 324,23 336,23" fill="#7e22ce"/>
+    <circle cx="294" cy="124" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="294" y="124" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">6</text>
+  </g>
+</svg>

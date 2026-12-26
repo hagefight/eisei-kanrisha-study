@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "files": [
+    "topics.json",
+    "questions/intro-law-h.json",
+    "questions/intro-hyg-h.json",
+    "questions/intro-law-g.json",
+    "questions/intro-hyg-g.json",
+    "questions/intro-phys.json",
+    "questions/applied-contrast.json",
+    "extras/contrasts.json",
+    "extras/traps.json",
+    "extras/substances.json",
+    "extras/duties.json",
+    "extras/calcs.json",
+    "extras/figures.json"
+  ]
+}

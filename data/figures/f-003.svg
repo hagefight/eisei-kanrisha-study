@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="眼の構造の模式図">
+  <title>眼の構造の模式図</title>
+  <rect x="4" y="4" width="352" height="232" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="188" cy="120" r="88" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+  <circle cx="188" cy="120" r="81" fill="#f0f9ff" stroke="none"/>
+  <g>
+    <polyline points="16,96 86,96 136,102 263,120" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3"/>
+    <polyline points="16,144 86,144 136,138 263,120" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 3"/>
+    <polygon points="48,96 38,91 38,101" fill="#d97706"/>
+    <polygon points="48,144 38,139 38,149" fill="#d97706"/>
+  </g>
+  <g data-part="cornea">
+    <rect x="28" y="44" width="84" height="132" fill="#ffffff" fill-opacity="0"/>
+    <path d="M110 68 C70 84, 70 156, 110 172 C94 148, 94 92, 110 68 Z" fill="#bae6fd" fill-opacity="0.85" stroke="#0284c7" stroke-width="2.5"/>
+    <line x1="56" y1="68" x2="88" y2="92" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="46" cy="60" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="46" y="60" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text>
+  </g>
+  <g data-part="iris">
+    <rect x="36" y="162" width="56" height="30" fill="#ffffff" fill-opacity="0"/>
+    <rect x="104" y="68" width="12" height="32" rx="4" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+    <rect x="104" y="140" width="12" height="32" rx="4" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+    <line x1="110" y1="102" x2="110" y2="138" stroke="#b45309" stroke-width="2" stroke-dasharray="3 3"/>
+    <line x1="64" y1="172" x2="104" y2="158" stroke="#b45309" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="52" cy="176" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="52" y="176" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+  </g>
+  <g data-part="lens">
+    <ellipse cx="136" cy="120" rx="17" ry="36" fill="#7dd3fc" fill-opacity="0.85" stroke="#0369a1" stroke-width="2.5"/>
+    <circle cx="136" cy="120" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="136" y="120" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text>
+  </g>
+  <g data-part="ciliary">
+    <rect x="116" y="16" width="52" height="72" fill="#ffffff" fill-opacity="0"/>
+    <rect x="116" y="156" width="44" height="40" fill="#ffffff" fill-opacity="0"/>
+    <path d="M118 66 Q136 52 154 66 L146 80 L126 80 Z" fill="#fda4af" stroke="#be123c" stroke-width="2"/>
+    <line x1="129" y1="80" x2="131" y2="85" stroke="#be123c" stroke-width="2"/>
+    <line x1="143" y1="80" x2="141" y2="85" stroke="#be123c" stroke-width="2"/>
+    <path d="M118 174 Q136 188 154 174 L146 160 L126 160 Z" fill="#fda4af" stroke="#be123c" stroke-width="2"/>
+    <line x1="129" y1="160" x2="131" y2="155" stroke="#be123c" stroke-width="2"/>
+    <line x1="143" y1="160" x2="141" y2="155" stroke="#be123c" stroke-width="2"/>
+    <line x1="140" y1="45" x2="138" y2="58" stroke="#be123c" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="140" cy="32" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="140" y="32" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text>
+  </g>
+  <g data-part="retina">
+    <path d="M209 48 A75 75 0 0 1 209 192" fill="none" stroke="#fef08a" stroke-width="26" opacity="0"/>
+    <path d="M209 48 A75 75 0 0 1 209 192" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="263" cy="120" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="234" y1="78" x2="254" y2="92" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle cx="224" cy="72" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="224" y="72" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">5</text>
+  </g>
+  <g data-part="optic_nerve">
+    <path d="M262 134 L344 148 L340 174 L256 158 Z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2.5"/>
+    <line x1="266" y1="145" x2="338" y2="158" stroke="#7c3aed" stroke-width="1.5"/>
+    <line x1="264" y1="152" x2="336" y2="165" stroke="#7c3aed" stroke-width="1.5"/>
+    <circle cx="314" cy="156" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="314" y="156" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">6</text>
+  </g>
+</svg>

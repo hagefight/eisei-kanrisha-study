@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-label="耳の構造：聴覚と平衡感覚">
+  <title>耳の構造：聴覚と平衡感覚</title>
+  <rect x="4" y="4" width="352" height="232" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M40 72 C22 66, 12 88, 16 122 C18 152, 26 178, 42 174 C48 172, 48 158, 42 150 C34 140, 32 110, 42 98 C48 90, 48 76, 40 72 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <path d="M122 86 Q164 78 202 92 L202 162 Q164 176 122 160 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <g data-part="canal">
+    <path d="M40 106 L118 106 L114 146 L40 146 Z" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+    <path d="M24 114 Q30 126 24 138" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+    <path d="M32 118 Q36 126 32 134" fill="none" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="76" cy="126" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="76" y="126" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">1</text>
+  </g>
+  <g data-part="eardrum">
+    <rect x="98" y="42" width="32" height="62" fill="#ffffff" fill-opacity="0"/>
+    <line x1="114" y1="70" x2="118" y2="104" stroke="#a16207" stroke-width="2" stroke-dasharray="3 3"/>
+    <ellipse cx="118" cy="126" rx="7" ry="22" transform="rotate(-10 118 126)" fill="#fde047" stroke="#a16207" stroke-width="2.5"/>
+    <circle cx="114" cy="56" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="114" y="56" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">2</text>
+  </g>
+  <g data-part="ossicles">
+    <rect x="130" y="44" width="72" height="104" fill="#ffffff" fill-opacity="0"/>
+    <line x1="166" y1="69" x2="162" y2="104" stroke="#475569" stroke-width="2" stroke-dasharray="3 3"/>
+    <path d="M124 124 L142 106 L152 112 L134 130 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+    <path d="M148 106 L168 104 L172 126 L156 122 Z" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <path d="M170 116 L194 112 L194 130 L170 124 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+    <circle cx="166" cy="56" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="166" y="56" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">3</text>
+  </g>
+  <g data-part="semicircular">
+    <rect x="198" y="22" width="84" height="84" fill="#ffffff" fill-opacity="0"/>
+    <path d="M214 102 C202 68, 212 30, 232 30 C252 30, 256 66, 244 100" fill="none" stroke="#0369a1" stroke-width="10" stroke-linecap="round"/>
+    <path d="M214 102 C202 68, 212 30, 232 30 C252 30, 256 66, 244 100" fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"/>
+    <path d="M226 98 C232 60, 254 38, 270 50 C282 60, 274 92, 252 104" fill="none" stroke="#0369a1" stroke-width="10" stroke-linecap="round"/>
+    <path d="M226 98 C232 60, 254 38, 270 50 C282 60, 274 92, 252 104" fill="none" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"/>
+    <path d="M204 88 C216 74, 248 74, 260 90" fill="none" stroke="#0369a1" stroke-width="9" stroke-linecap="round"/>
+    <path d="M204 88 C216 74, 248 74, 260 90" fill="none" stroke="#bae6fd" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="240" cy="46" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="240" y="46" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">4</text>
+  </g>
+  <g data-part="vestibule">
+    <ellipse cx="228" cy="132" rx="28" ry="30" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+    <circle cx="212" cy="122" r="3" fill="#15803d"/>
+    <circle cx="218" cy="148" r="3" fill="#15803d"/>
+    <circle cx="244" cy="118" r="3" fill="#15803d"/>
+    <circle cx="228" cy="134" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="228" y="134" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">5</text>
+  </g>
+  <g data-part="cochlea">
+    <circle cx="300" cy="146" r="38" fill="#fbcfe8" stroke="#be185d" stroke-width="2.5"/>
+    <path d="M264 142 C266 116, 294 106, 316 118 C334 128, 336 156, 320 170 C304 184, 280 176, 276 156 C274 140, 288 128, 304 132 C314 135, 318 148, 308 156" fill="none" stroke="#be185d" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="302" cy="146" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="302" y="146" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">6</text>
+  </g>
+  <g data-part="eustachian">
+    <path d="M148 162 L168 158 L204 218 L184 224 Z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2"/>
+    <circle cx="176" cy="196" r="13" fill="#1e293b" stroke="#ffffff" stroke-width="2"/>
+    <text x="176" y="196" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">7</text>
+  </g>
+</svg>

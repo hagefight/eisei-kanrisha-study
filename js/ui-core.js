@@ -258,6 +258,7 @@ function renderHome(container, params, ctx) {
     const review = pickReview(record, ctx.data);
     container.append(
       el("div", "home-actions", null, [
+        goButton(ctx, "サクッと1問1答 ∞", "endless", undefined, "button button-primary"),
         goButton(ctx, `今日の1セット（${today.length}問）`, "quiz", { key: "today" }, "button button-primary"),
         goButton(ctx, `間違い・迷いを復習（${review.length}問）`, "quiz", { key: "review" }),
         // 途中の模試がある時だけ。

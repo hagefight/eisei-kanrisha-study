@@ -6,6 +6,7 @@ import { registerSettings } from "./ui-settings.js";
 import { registerExtras } from "./ui-extras.js";
 import { registerExam } from "./ui-exam.js";
 import { registerTools } from "./ui-tools.js";
+import { registerEndless } from "./ui-endless.js";
 
 function getLocalStorage() {
   try {
@@ -71,6 +72,7 @@ async function boot() {
   registerExtras(router);
   registerExam(router);
   registerTools(router);
+  registerEndless(router);
   router.start();
 }
 
